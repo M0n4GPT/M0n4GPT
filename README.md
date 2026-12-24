@@ -17,12 +17,41 @@ M.S. in Computer Engineering, New York University.
 
 Streaming systems · Lakehouse architecture · Data correctness · Distributed storage
 
-Java · Python · C++ · SQL · Linux
+### 💻 Languages and tools
+
+![Java](https://img.shields.io/badge/Java-A64B21?style=flat&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-32649A?style=flat&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-13528B?style=flat&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-3E6376?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTIgNWExMCA0IDAgMSAwIDIwIDBBMTAgNCAwIDEgMCAyIDVNMiA4UTEyIDE1IDIyIDhWMTNRMTIgMjAgMiAxM1pNMiAxNlExMiAyMyAyMiAxNlYyMFExMiAyNyAyIDIwWiIvPjwvc3ZnPg%3D%3D&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-22262B?style=flat&logo=duckdb&logoColor=FFEF00)
+![pytest](https://img.shields.io/badge/pytest-345B75?style=flat&logo=pytest&logoColor=white)
+
+![Linux](https://img.shields.io/badge/Linux-333A42?style=flat&logo=linux&logoColor=FFD439)
+![Git](https://img.shields.io/badge/Git-BA3E25?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-125FAE?style=flat&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-315FC1?style=flat&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-295BC1?style=flat&logo=githubactions&logoColor=white)
+
+<details>
+<summary>More tools and platforms</summary>
+
+![HTML5](https://img.shields.io/badge/HTML5-BE421C?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-245CAB?style=flat&logo=css&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-273344?style=flat&logo=markdown&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-A42931?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTIgNWExMCA0IDAgMSAwIDIwIDBBMTAgNCAwIDEgMCAyIDVNMiA4UTEyIDE1IDIyIDhWMTNRMTIgMjAgMiAxM1pNMiAxNlExMiAyMyAyMiAxNlYyMFExMiAyNyAyIDIwWiIvPjwvc3ZnPg%3D%3D&logoColor=white)
+
+![VS Code](https://img.shields.io/badge/VS%20Code-1468A2?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEgN0wzIDVMOSAxMEwxOCAxTDIzIDNWMjFMMTggMjNMOSAxNEwzIDE5TDEgMTdMNiAxMlpNMTIgMTJMMTggMTZWOFoiLz48L3N2Zz4%3D&logoColor=white)
+![Eclipse](https://img.shields.io/badge/Eclipse-46396D?style=flat&logo=eclipseide&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-1567AA?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEgMkgxMVYxMkgxWk0xMyAySDIzVjEySDEzWk0xIDE0SDExVjI0SDFaTTEzIDE0SDIzVjI0SDEzWiIvPjwvc3ZnPg%3D%3D&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-303035?style=flat&logo=apple&logoColor=white)
+
+</details>
 
 ### 📊 GitHub activity
 
 ![GitHub contributions over the past year](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=M0n4GPT&theme=github)
 
-### 🎧 On Spotify
+### 🎧 Listening
 
-[![Spotify profile and listening activity](https://novatorem-xi-topaz.vercel.app/api/spotify)](https://open.spotify.com/user/315phjfmarifz4ersnlhixh4tq2m)
+[![Current or most recent track via Last.fm · Open Spotify profile](https://novatorem-xi-topaz.vercel.app/api/listening)](https://open.spotify.com/user/315phjfmarifz4ersnlhixh4tq2m)
