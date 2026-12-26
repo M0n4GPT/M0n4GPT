@@ -13,6 +13,10 @@ M.S. in Computer Engineering, New York University.
 - **[Conversion Delay Audit](https://github.com/M0n4GPT/conversion-delay-audit)** — In a DuckDB experiment with synthetic data, swapping two timestamps flips two day-7 labels without changing any of the four window totals. [Reproduce the error](https://github.com/M0n4GPT/conversion-delay-audit#can-the-totals-pass-with-two-wrong-labels)
 - **[Mem](https://github.com/M0n4GPT/mem)** — A local-first CLI for carrying project decisions and next steps across AI coding sessions. It stores Markdown notes in Git, previews the next session’s context, and flags privacy risks in local settings. [Try the local demo](https://github.com/M0n4GPT/mem#quick-start)
 
+### 🔀 Upstream contributions
+
+- **[Apache Fluss #5774](https://github.com/apache/fluss/pull/5774)** — A Flink SQL `UPDATE` can report success while leaving values in a sequence group unchanged. I proposed rejecting these assignments during query planning.
+
 ### 🛠 Technical interests
 
 Streaming systems · Lakehouse architecture · Data correctness · Distributed storage
