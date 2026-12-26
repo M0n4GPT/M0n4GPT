@@ -25,8 +25,11 @@ Streaming systems · Lakehouse architecture · Data correctness · Distributed s
 
 ![Java](https://img.shields.io/badge/Java-A64B21?style=flat&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-32649A?style=flat&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-007D9C?style=flat&logo=go&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-13528B?style=flat&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-3E6376?style=flat&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0id2hpdGUiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTIgNWExMCA0IDAgMSAwIDIwIDBBMTAgNCAwIDEgMCAyIDVNMiA4UTEyIDE1IDIyIDhWMTNRMTIgMjAgMiAxM1pNMiAxNlExMiAyMyAyMiAxNlYyMFExMiAyNyAyIDIwWiIvPjwvc3ZnPg%3D%3D&logoColor=white)
+![Apache Flink](https://img.shields.io/badge/Apache%20Flink-C52B56?style=flat&logo=apacheflink&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-22262B?style=flat&logo=duckdb&logoColor=FFEF00)
 ![pytest](https://img.shields.io/badge/pytest-345B75?style=flat&logo=pytest&logoColor=white)
 
