@@ -15,7 +15,7 @@ M.S. in Computer Engineering, New York University.
 
 ### 🔀 Upstream contributions
 
-- **[Apache Fluss #5774](https://github.com/apache/fluss/pull/5774)** — A Flink SQL `UPDATE` can report success while leaving values in a sequence group unchanged. I proposed rejecting these assignments during query planning.
+- **[Apache Fluss #5774](https://github.com/apache/fluss/pull/5774)** (merged) — A Flink SQL `UPDATE` could report success while leaving values in a sequence group unchanged. I updated Fluss to reject these assignments during query planning and added regression tests and documentation.
 
 ### 🛠 Technical interests
 
