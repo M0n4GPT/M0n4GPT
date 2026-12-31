@@ -15,7 +15,9 @@ M.S. in Computer Engineering, New York University.
 
 ### 🔀 Upstream contributions
 
+- **[Apache Paimon #12449](https://github.com/apache/paimon/pull/12449)** (merged) — A typo like `id NOT IN (,)` in a PyPaimon delete could remove every row with a non-null `id`. I fixed the `WHERE` parser to reject missing or misplaced commas in `IN` and `NOT IN` lists. Regression tests verify that rejected updates and deletes leave the rows and snapshot ID unchanged.
 - **[Apache Fluss #5774](https://github.com/apache/fluss/pull/5774)** (merged) — A Flink SQL `UPDATE` could report success while leaving values in a sequence group unchanged. I updated Fluss to reject these assignments during query planning and added regression tests and documentation.
+- **[Apache Paimon #12399](https://github.com/apache/paimon/pull/12399)** (merged) — I added a SQL example showing how to exclude `update_time` from changelog deduplication so a timestamp-only change updates the stored row without emitting an update pair.
 
 ### 🛠 Technical interests
 
