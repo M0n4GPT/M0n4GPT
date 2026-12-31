@@ -1,6 +1,6 @@
 # Yanwen (Mona) Mei
 
-<img align="right" alt="Coding cat" height="125" src="https://github.com/M0n4GPT/M0n4GPT/blob/main/img/pusheencode.gif" />
+<img align="right" alt="Coding cat" height="125" src="https://github.com/M0n4GPT/M0n4GPT/blob/main/img/cami-pusheencode.gif" />
 
 I’m a software engineer working on data infrastructure, data quality, and pipeline reliability.
 
